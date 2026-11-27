@@ -31,3 +31,31 @@ Scope: one GPU node, measured once, in
 
 The runner's behaviour is tested with stubs in `tests/`. Those tests make no
 cloud call.
+
+## Run it (moved from the README)
+
+Set the variables from the [README quick start](../README.md#quick-start) first.
+
+Pick one run; each bills once.
+
+```bash
+# Export the step 1 variables first.
+
+# Fixed pool:
+scripts/run_measured.sh \
+  /tmp/nim-run-fixed
+```
+
+<!-- separate: a second run bills again -->
+Or autoscale, 0 to 1 to 0, with the same variables:
+
+```bash
+scripts/run_measured.sh --autoscale \
+  /tmp/nim-run-autoscale
+```
+
+Scope: one GPU node, measured once, in
+[run 3](docs/runs/2026-09-28-run-3-autoscale.md). The runner ends with the
+cluster deleted, or leaves the watchdog armed and prints the delete
+commands; details in
+[docs/autoscaling-and-runner.md](docs/autoscaling-and-runner.md).
