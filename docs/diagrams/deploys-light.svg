@@ -9,12 +9,12 @@
 <rect x="188" y="16" width="156" height="54" rx="5" fill="#E2E8E5" stroke="#466065" stroke-width="1.5"/>
 <text x="266" y="39" font-size="12.5" fill="#152428" text-anchor="middle" font-weight="600">NGC registry</text>
 <text x="266" y="57" font-size="12" fill="#466065" text-anchor="middle">nvcr.io/nim/meta</text>
-<rect x="8" y="104" width="344" height="350" rx="8" fill="none" stroke="#93690D" stroke-dasharray="7 5"/>
-<path d="M94 70 L94 118" fill="none" stroke="#426E33" stroke-width="2"/><polygon points="89,110 99,110 94,118" fill="#426E33"/>
+<rect x="8" y="104" width="344" height="350" rx="8" fill="none" stroke="#8F6E0C" stroke-dasharray="7 5"/>
+<path d="M94 70 L94 118" fill="none" stroke="#2B5F29" stroke-width="2"/><polygon points="89,110 99,110 94,118" fill="#2B5F29"/>
 <rect x="13.4" y="84" width="161.2" height="18" rx="3" fill="#F8F9F8"/><text x="94" y="97" font-size="12" fill="#466065" text-anchor="middle">OpenAI-compatible API</text>
 <path d="M266 70 L266 118" fill="none" stroke="#466065" stroke-width="1.5"/><polygon points="261,110 271,110 266,118" fill="#466065"/>
 <rect x="225.0" y="84" width="82.0" height="18" rx="3" fill="#F8F9F8"/><text x="266" y="97" font-size="12" fill="#466065" text-anchor="middle">image pull</text>
-<rect x="24" y="118" width="312" height="70" rx="5" fill="#E2E8E5" stroke="#426E33" stroke-width="1.5"/>
+<rect x="24" y="118" width="312" height="70" rx="5" fill="#E2E8E5" stroke="#2B5F29" stroke-width="1.5"/>
 <text x="180" y="141" font-size="12.5" fill="#152428" text-anchor="middle" font-weight="600">NIM pod</text>
 <text x="180" y="159" font-size="12" fill="#466065" text-anchor="middle">llama3-8b-instruct 1.0.0</text>
 <text x="180" y="175" font-size="12" fill="#152428" text-anchor="middle">vllm-fp16-tp1</text>
@@ -22,28 +22,28 @@
 <rect x="53.4" y="202" width="89.2" height="18" rx="3" fill="#F8F9F8"/><text x="98" y="215" font-size="12" fill="#466065" text-anchor="middle">model files</text>
 <path d="M262 188 L262 236" fill="none" stroke="#466065" stroke-width="1.5"/><polygon points="257,228 267,228 262,236" fill="#466065"/>
 <rect x="213.8" y="202" width="96.4" height="18" rx="3" fill="#F8F9F8"/><text x="262" y="215" font-size="12" fill="#466065" text-anchor="middle">scheduled on</text>
-<rect x="24" y="236" width="148" height="54" rx="5" fill="#E2E8E5" stroke="#3A689E" stroke-width="1.5"/>
+<rect x="24" y="236" width="148" height="54" rx="5" fill="#E2E8E5" stroke="#547FB8" stroke-width="1.5"/>
 <text x="98" y="259" font-size="12.5" fill="#152428" text-anchor="middle" font-weight="600">Persistent disk</text>
 <text x="98" y="277" font-size="12" fill="#466065" text-anchor="middle">50 GiB model cache</text>
-<rect x="188" y="236" width="148" height="102" rx="5" fill="#E2E8E5" stroke="#93690D" stroke-width="1.5"/>
+<rect x="188" y="236" width="148" height="102" rx="5" fill="#E2E8E5" stroke="#8F6E0C" stroke-width="1.5"/>
 <text x="262" y="259" font-size="12.5" fill="#152428" text-anchor="middle" font-weight="600">GPU node</text>
 <text x="262" y="277" font-size="12" fill="#466065" text-anchor="middle">g2-standard-4, one</text>
 <text x="262" y="293" font-size="12" fill="#466065" text-anchor="middle">L4</text>
 <text x="262" y="309" font-size="12" fill="#152428" text-anchor="middle">pool 0 to 1 with</text>
 <text x="262" y="325" font-size="12" fill="#152428" text-anchor="middle">AUTOSCALE=1</text>
-<path d="M262 386 L262 338" fill="none" stroke="#0A5B87" stroke-width="1.5" stroke-dasharray="5 4"/><polygon points="257,346 267,346 262,338" fill="#0A5B87"/>
+<path d="M262 386 L262 338" fill="none" stroke="#045589" stroke-width="1.5" stroke-dasharray="5 4"/><polygon points="257,346 267,346 262,338" fill="#045589"/>
 <rect x="199.4" y="352" width="125.2" height="18" rx="3" fill="#F8F9F8"/><text x="262" y="365" font-size="12" fill="#466065" text-anchor="middle">adds and removes</text>
-<rect x="188" y="386" width="148" height="54" rx="5" fill="#E2E8E5" stroke="#93690D" stroke-width="1.5"/>
+<rect x="188" y="386" width="148" height="54" rx="5" fill="#E2E8E5" stroke="#8F6E0C" stroke-width="1.5"/>
 <text x="262" y="409" font-size="12.5" fill="#152428" text-anchor="middle" font-weight="600">Cluster autoscaler</text>
 <text x="262" y="427" font-size="12" fill="#466065" text-anchor="middle">managed by GKE</text>
 <text x="20" y="419" font-size="12" fill="#152428" font-weight="600">GKE cluster,</text>
 <text x="20" y="436" font-size="12" fill="#152428" font-weight="600">us-central1-a</text>
 <text x="16" y="482" font-size="12.5" fill="#152428" font-weight="600">Legend</text>
-<rect x="16" y="494" width="16" height="11" rx="2.5" fill="#E2E8E5" stroke="#426E33" stroke-width="1.5"/>
+<rect x="16" y="494" width="16" height="11" rx="2.5" fill="#E2E8E5" stroke="#2B5F29" stroke-width="1.5"/>
 <text x="40" y="504" font-size="12" fill="#466065">Backend</text>
-<rect x="188" y="494" width="16" height="11" rx="2.5" fill="#E2E8E5" stroke="#3A689E" stroke-width="1.5"/>
+<rect x="188" y="494" width="16" height="11" rx="2.5" fill="#E2E8E5" stroke="#547FB8" stroke-width="1.5"/>
 <text x="212" y="504" font-size="12" fill="#466065">Database</text>
-<rect x="16" y="516" width="16" height="11" rx="2.5" fill="#E2E8E5" stroke="#93690D" stroke-width="1.5"/>
+<rect x="16" y="516" width="16" height="11" rx="2.5" fill="#E2E8E5" stroke="#8F6E0C" stroke-width="1.5"/>
 <text x="40" y="526" font-size="12" fill="#466065">Cloud</text>
 <rect x="188" y="516" width="16" height="11" rx="2.5" fill="#E2E8E5" stroke="#466065" stroke-width="1.5"/>
 <text x="212" y="526" font-size="12" fill="#466065">External</text>
