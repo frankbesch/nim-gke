@@ -55,7 +55,6 @@ scripts/run_measured.sh --autoscale \
 ```
 
 Scope: one GPU node, measured once, in
-[run 3](docs/runs/2026-09-28-run-3-autoscale.md). The runner ends with the
+[run 3](runs/2026-09-28-run-3-autoscale.md). The runner ends with the
 cluster deleted, or leaves the watchdog armed and prints the delete
-commands; details in
-[docs/autoscaling-and-runner.md](docs/autoscaling-and-runner.md).
+commands.
